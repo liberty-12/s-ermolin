@@ -1,0 +1,152 @@
+body {
+  /* background-color: #aaaaaa; */
+  text-align: center;
+  vertical-align: top;
+  margin-top: 0px;
+  margin-bottom: 0px;
+
+  font-family: Arial, sans-serif;
+  /* color: #f1f3ec; */
+
+  background-color: #2a1f1f;
+  color: #e0e0e0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  text-align: center;
+  color: #f1c40f; /* золотистый */
+}
+
+h1 {
+  font-size: 160%;
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 120%;
+  font-weight: bold;
+}
+
+h3 {
+  font-size: 100%;
+  font-weight: bold;
+  text-align: center;
+}
+
+h4 {
+  font-size: 100%;
+  text-decoration: none;
+  margin-top: 10px;
+  margin-left: 8px;
+  padding-right: 10px;
+}
+
+h5 {
+  font-size: 95%;
+  /* color: #f5d164; */
+  font-weight: bold;
+  text-align: left;
+  margin-top: 10px;
+  margin-left: 8px;
+  padding-right: 10px;
+}
+
+a {
+  color: #e0e0e0; /* темно-бордовый */
+}
+a:hover {
+  /* text-decoration: underline; */
+  color: #ffd700; /* золотой при наведении */
+}
+
+p {
+  font-size: 100%;
+  text-decoration: none;
+  color: #f1f3ec;
+  margin-top: 15pt;
+  margin-bottom: 20pt;
+  margin-left: 20pt;
+  margin-right: 20pt;
+  text-align: justify;
+  text-indent: 18pt;
+}
+
+pre {
+  font-family: Arial, sans-serif;
+  font-size: 100%;
+  text-decoration: none;
+  color: #f1f3ec;
+  margin-left: 10pt;
+}
+
+table {
+  background-color: #1c1b1d;
+  color: #f1f3ec;
+  margin: 0 auto;
+  text-align: center;
+}
+
+table.actors {
+  border-width: 1px;
+  border-spacing: 1px;
+  border-style: dotted;
+  border-color: #808080;
+  border-collapse: collapse;
+  background-color: #2f2f2f;
+}
+
+table.actors td {
+  border-width: 1px;
+  padding: 2px;
+  border-style: dotted;
+  border-color: #808080;
+  background-color: #2f2f2f;
+}
+
+.form {
+  background-color: #f0f0dc;
+  color: #0a0a0a;
+  text-align: center;
+  border-color: #555555;
+  border-width: 1px;
+  margin-top: 10px;
+}
+
+.menu0small {
+  margin-left: 40px;
+  /* color: #f1f3ec; */
+  font-size: 90%;
+  margin-top: 3pt;
+}
+
+.menu0big {
+  margin-left: 30px;
+  /* color: #F5D164; */
+  /* color: #f1f3ec; */
+  font-size: 115%;
+  margin-top: 3pt;
+  margin-bottom: 3pt;
+  font-weight: bold;
+}
+
+.menu1small {
+  margin-left: 100px;
+  /* color: #f1f3ec; */
+  font-size: 90%;
+  margin-top: 0pt;
+  margin-right: 20px;
+}
+
+.menu1big {
+  margin-left: 100px;
+  /* color: #F5D164; */
+  /* color: #f1f3ec; */
+  font-size: 115%;
+  margin-top: 3pt;
+  margin-bottom: 3pt;
+  font-weight: bold;
+}
+
+.highlight {
+  color: #f1c40f;
+}
